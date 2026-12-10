@@ -1,0 +1,30 @@
+# Python backend for club management
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+.env
+venv/
+.venv
+
+# Node & local tooling
+node_modules/
+npm-debug.log*
+
+# Teacher IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local development & testing
+instance/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS generated files
+.DS_Store
+Thumbs.db
