@@ -1,0 +1,7 @@
+# Core application ownership
+/src/app.py                   @SyukurGit
+/src/backend/                 @SyukurGit
+/src/static/                  @SyukurGit
+
+# Default repository owner for all other files
+*                             @SyukurGit
